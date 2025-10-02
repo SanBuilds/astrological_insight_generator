@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dateutil
+pydantic
+sentence_transformers
+chromadb
+google-generativeai
+python-dotenv
+transformers
+torch
+sentencepiece
+huggingface-hub
+langchain
